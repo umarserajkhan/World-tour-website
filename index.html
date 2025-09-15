@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>World Tour | Explore the World</title>
+    <meta name="description" content="Discover breathtaking travel tours around the world. Book curated trips with ease and travel smarter.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container header__inner">
+            <a href="#home" class="logo" aria-label="World Tour home">
+                <i class="ri-earth-fill"></i>
+                <span>WorldTour</span>
+            </a>
+            <nav class="nav" id="nav" aria-label="Primary">
+                <ul class="nav__list">
+                    <li><a class="nav__link" href="#home">Home</a></li>
+                    <li><a class="nav__link" href="#tours">Tours</a></li>
+                    <li><a class="nav__link" href="#destinations">Destinations</a></li>
+                    <li><a class="nav__link" href="#testimonials">Reviews</a></li>
+                    <li><a class="nav__link" href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn--sm btn--primary nav__cta">Book Now</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home" aria-label="Hero">
+        <div class="hero__bg" role="img" aria-label="Snowy mountain landscape"></div>
+        <div class="container hero__content">
+            <h1 class="hero__title">Explore the world, your way.</h1>
+            <p class="hero__subtitle">Handpicked tours. Local experts. Unforgettable memories.</p>
+            <div class="hero__actions">
+                <a href="#tours" class="btn btn--primary">Discover Tours</a>
+                <a href="#destinations" class="btn btn--ghost">Top Destinations</a>
+            </div>
+            <form class="search" id="searchForm" autocomplete="off">
+                <i class="ri-search-2-line" aria-hidden="true"></i>
+                <input type="text" id="searchInput" placeholder="Search tours, cities, experiences..." aria-label="Search tours">
+                <button type="submit" class="btn btn--sm btn--primary">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="features section" aria-label="Why choose us">
+        <div class="container">
+            <div class="section__head">
+                <h2 class="section__title">Why travel with us</h2>
+                <p class="section__subtitle">Every trip is crafted for comfort, safety, and authentic experiences.</p>
+            </div>
+            <div class="grid features__grid">
+                <article class="card feature">
+                    <i class="ri-shield-check-line feature__icon" aria-hidden="true"></i>
+                    <h3>Trusted Guides</h3>
+                    <p>Licensed local experts who know every hidden gem.</p>
+                </article>
+                <article class="card feature">
+                    <i class="ri-calendar-check-line feature__icon" aria-hidden="true"></i>
+                    <h3>Flexible Schedules</h3>
+                    <p>Easy rescheduling and free cancellation on eligible tours.</p>
+                </article>
+                <article class="card feature">
+                    <i class="ri-star-smile-line feature__icon" aria-hidden="true"></i>
+                    <h3>Top Rated</h3>
+                    <p>95% of travelers rate us 5 stars across thousands of reviews.</p>
+                </article>
+                <article class="card feature">
+                    <i class="ri-global-line feature__icon" aria-hidden="true"></i>
+                    <h3>Worldwide</h3>
+                    <p>Tours in 80+ countries across all continents.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="tours section" id="tours" aria-label="Popular tours">
+        <div class="container">
+            <div class="section__head">
+                <h2 class="section__title">Popular Tours</h2>
+                <p class="section__subtitle">Curated adventures to kickstart your next journey.</p>
+            </div>
+            <div class="grid tours__grid">
+                <article class="card tour reveal">
+                    <div class="tour__img" style="--bg:url('https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1600&auto=format&fit=crop')"></div>
+                    <div class="tour__body">
+                        <h3 class="tour__title">Alpine Escape</h3>
+                        <p class="tour__meta"><i class="ri-map-pin-line"></i> Switzerland • 6 days</p>
+                        <p class="tour__desc">Cable cars, glacier walks, and cozy chalets with panoramic views.</p>
+                        <div class="tour__footer">
+                            <span class="price">$1,250</span>
+                            <a class="btn btn--sm btn--primary" href="#contact">Book</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card tour reveal">
+                    <div class="tour__img" style="--bg:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1600&auto=format&fit=crop')"></div>
+                    <div class="tour__body">
+                        <h3 class="tour__title">Sahara Nights</h3>
+                        <p class="tour__meta"><i class="ri-map-pin-line"></i> Morocco • 4 days</p>
+                        <p class="tour__desc">Camel treks, desert glamping, and star-studded skies.</p>
+                        <div class="tour__footer">
+                            <span class="price">$890</span>
+                            <a class="btn btn--sm btn--primary" href="#contact">Book</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card tour reveal">
+                    <div class="tour__img" style="--bg:url('https://images.unsplash.com/photo-1494475673543-6a6a27143b22?q=80&w=1600&auto=format&fit=crop')"></div>
+                    <div class="tour__body">
+                        <h3 class="tour__title">Tokyo Discovery</h3>
+                        <p class="tour__meta"><i class="ri-map-pin-line"></i> Japan • 5 days</p>
+                        <p class="tour__desc">Food alleys, neon nights, and tranquil temples in one trip.</p>
+                        <div class="tour__footer">
+                            <span class="price">$1,480</span>
+                            <a class="btn btn--sm btn--primary" href="#contact">Book</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card tour reveal">
+                    <div class="tour__img" style="--bg:url('https://images.unsplash.com/photo-1464863979621-258859e62245?q=80&w=1600&auto=format&fit=crop')"></div>
+                    <div class="tour__body">
+                        <h3 class="tour__title">Patagonia Trails</h3>
+                        <p class="tour__meta"><i class="ri-map-pin-line"></i> Argentina • 7 days</p>
+                        <p class="tour__desc">Hike dramatic peaks and pristine lakes off the beaten path.</p>
+                        <div class="tour__footer">
+                            <span class="price">$1,720</span>
+                            <a class="btn btn--sm btn--primary" href="#contact">Book</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations section" id="destinations" aria-label="Top destinations">
+        <div class="container">
+            <div class="section__head">
+                <h2 class="section__title">Top Destinations</h2>
+                <p class="section__subtitle">From bustling cities to serene getaways.</p>
+            </div>
+            <div class="masonry">
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1505764706515-aa95265c5abc?q=80&w=1200&auto=format&fit=crop" alt="Paris skyline at sunset"><figcaption>Paris</figcaption></figure>
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1470075801209-17f9ec0cada6?q=80&w=1200&auto=format&fit=crop" alt="Santorini white houses and blue domes"><figcaption>Santorini</figcaption></figure>
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1468413253725-0d5181091126?q=80&w=1200&auto=format&fit=crop" alt="New York skyline"><figcaption>New York</figcaption></figure>
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Bali rice terraces"><figcaption>Bali</figcaption></figure>
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1200&auto=format&fit=crop" alt="Cape Town mountains and coast"><figcaption>Cape Town</figcaption></figure>
+                <figure class="masonry__item"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=1200&auto=format&fit=crop" alt="Kyoto temple in autumn"><figcaption>Kyoto</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials" aria-label="Traveler reviews">
+        <div class="container">
+            <div class="section__head">
+                <h2 class="section__title">Traveler Stories</h2>
+                <p class="section__subtitle">Real experiences from our community.</p>
+            </div>
+            <div class="grid testimonials__grid">
+                <article class="testimonial card">
+                    <div class="testimonial__header">
+                        <img class="avatar" src="https://i.pravatar.cc/100?img=32" alt="Photo of Emma">
+                        <div>
+                            <h3>Emma</h3>
+                            <p class="muted">Alpine Escape</p>
+                        </div>
+                    </div>
+                    <p>Everything was perfectly organized and our guide made it feel personal. The views were beyond words!</p>
+                    <div class="stars" aria-label="5 star rating" title="5 stars">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                    </div>
+                </article>
+                <article class="testimonial card">
+                    <div class="testimonial__header">
+                        <img class="avatar" src="https://i.pravatar.cc/100?img=12" alt="Photo of Noah">
+                        <div>
+                            <h3>Noah</h3>
+                            <p class="muted">Tokyo Discovery</p>
+                        </div>
+                    </div>
+                    <p>Food tour in Shinjuku was the highlight. Loved the balance between guided time and free exploration.</p>
+                    <div class="stars" aria-label="4.5 star rating" title="4.5 stars">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                    </div>
+                </article>
+                <article class="testimonial card">
+                    <div class="testimonial__header">
+                        <img class="avatar" src="https://i.pravatar.cc/100?img=5" alt="Photo of Ava">
+                        <div>
+                            <h3>Ava</h3>
+                            <p class="muted">Sahara Nights</p>
+                        </div>
+                    </div>
+                    <p>Camping under the stars was magical. Safe, comfortable, and truly unforgettable.</p>
+                    <div class="stars" aria-label="5 star rating" title="5 stars">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta section" id="contact" aria-label="Contact and booking">
+        <div class="container cta__inner">
+            <div class="cta__copy">
+                <h2>Ready for your next adventure?</h2>
+                <p>Tell us where you want to go and well curate the perfect itinerary.</p>
+                <ul class="list">
+                    <li><i class="ri-check-line"></i> 24/7 support</li>
+                    <li><i class="ri-check-line"></i> Best price guarantee</li>
+                    <li><i class="ri-check-line"></i> Custom experiences</li>
+                </ul>
+            </div>
+            <form class="form" id="contactForm" novalidate>
+                <div class="form__row">
+                    <label>
+                        <span>Name</span>
+                        <input type="text" name="name" placeholder="Jane Doe" required>
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" placeholder="jane@email.com" required>
+                    </label>
+                </div>
+                <div class="form__row">
+                    <label class="full">
+                        <span>Destination</span>
+                        <input type="text" name="destination" placeholder="e.g., Bali, Alps, Tokyo" required>
+                    </label>
+                </div>
+                <div class="form__row">
+                    <label class="full">
+                        <span>Message</span>
+                        <textarea name="message" rows="4" placeholder="Share your dates, preferences, and group size..."></textarea>
+                    </label>
+                </div>
+                <button class="btn btn--primary" type="submit">Request Itinerary</button>
+                <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a class="logo" href="#home"><i class="ri-earth-fill"></i><span>WorldTour</span></a>
+            <p class="muted">© <span id="year"></span> WorldTour. All rights reserved.</p>
+            <div class="footer__socials">
+                <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+                <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

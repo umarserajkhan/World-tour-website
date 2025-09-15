@@ -1,0 +1,139 @@
+:root{
+    --bg:#0c0d10;
+    --panel:#12141a;
+    --muted:#9aa3b2;
+    --text:#e7edf6;
+    --brand:#26c6da;
+    --brand-2:#7c4dff;
+    --danger:#ff6b6b;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+    margin:0;
+    font-family:"Outfit",system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+    color:var(--text);
+    background:linear-gradient(180deg,#0a0b0f 0%, #0f1117 100%);
+}
+
+.container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.section{padding:72px 0}
+.section__head{margin-bottom:24px;text-align:center}
+.section__title{margin:0 0 8px;font-size:32px;letter-spacing:.2px}
+.section__subtitle{margin:0;color:var(--muted)}
+.grid{display:grid;gap:20px}
+.card{background:var(--panel);border-radius:var(--radius);box-shadow:var(--shadow)}
+.muted{color:var(--muted)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(15,17,23,.6);backdrop-filter:saturate(120%) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--text);text-decoration:none}
+.logo i{color:var(--brand)}
+.nav{display:flex;align-items:center;gap:20px}
+.nav__list{display:flex;gap:12px;list-style:none;margin:0;padding:0}
+.nav__link{display:inline-block;padding:8px 10px;border-radius:10px;color:var(--text);text-decoration:none}
+.nav__link:hover{background:rgba(255,255,255,.06)}
+.nav__cta{display:none}
+.nav-toggle{display:none;background:none;border:0;color:var(--text);font-size:24px}
+
+/* Hero */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center}
+.hero__bg{position:absolute;inset:0;background-image:linear-gradient(rgba(10,12,18,.4),rgba(10,12,18,.8)),var(--bg, url());background-position:center;background-size:cover;--bg:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1920&auto=format&fit=crop')}
+.hero__content{position:relative;padding:64px 0}
+.hero__title{font-size:44px;margin:0 0 8px}
+.hero__subtitle{margin:0 0 24px;color:var(--muted)}
+.hero__actions{display:flex;gap:12px;margin-bottom:18px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;text-decoration:none;border:1px solid transparent;color:#0a0b0f;font-weight:600}
+.btn--primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.btn--ghost{background:transparent;border-color:rgba(255,255,255,.16);color:var(--text)}
+.btn--sm{padding:8px 12px;border-radius:10px;font-size:14px}
+
+/* Search */
+.search{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:10px;border-radius:12px;max-width:680px}
+.search input{flex:1;min-width:140px;background:transparent;border:0;outline:0;color:var(--text)}
+.search i{color:var(--muted)}
+
+/* Features */
+.features__grid{grid-template-columns:repeat(4,1fr)}
+.feature{padding:18px}
+.feature__icon{font-size:28px;color:var(--brand)}
+
+/* Tours */
+.tours__grid{grid-template-columns:repeat(4,1fr)}
+.tour{overflow:hidden}
+.tour__img{height:180px;background-image:var(--bg);background-size:cover;background-position:center;border-radius:14px 14px 0 0}
+.tour__body{padding:16px}
+.tour__title{margin:0 0 6px}
+.tour__meta{margin:0 0 10px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.tour__desc{margin:0 0 12px;color:#cdd6e5}
+.tour__footer{display:flex;align-items:center;justify-content:space-between}
+.price{font-weight:800;letter-spacing:.3px}
+
+/* Masonry gallery */
+.masonry{columns:4 260px;column-gap:16px}
+.masonry__item{break-inside:avoid;background:var(--panel);border-radius:12px;overflow:hidden;margin:0 0 16px}
+.masonry__item img{width:100%;height:auto;display:block}
+.masonry__item figcaption{padding:10px;color:var(--muted)}
+
+/* Testimonials */
+.testimonials__grid{grid-template-columns:repeat(3,1fr)}
+.testimonial{padding:16px}
+.testimonial__header{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.avatar{width:40px;height:40px;border-radius:50%}
+.stars{color:#ffd166}
+
+/* CTA / Contact */
+.cta__inner{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.cta__copy .list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px;color:#cdd6e5}
+.cta__copy .list i{color:#6ee7f0}
+.form{background:var(--panel);padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.06)}
+.form__row{display:flex;gap:12px;margin:0 0 12px}
+.form__row .full{flex:1}
+.form label{flex:1;display:block}
+.form span{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
+.form input,.form textarea{width:100%;padding:12px 12px;border-radius:10px;background:#0e1116;border:1px solid rgba(255,255,255,.08);color:var(--text)}
+.form__note{margin:10px 0 0;color:var(--muted)}
+
+/* Footer */
+.footer{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;margin-top:40px}
+.footer__inner{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.footer__socials{display:flex;gap:10px}
+.footer__socials a{color:var(--muted)}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(10px);transition:all .6s ease}
+.reveal.is-visible{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+    .features__grid,.tours__grid{grid-template-columns:repeat(3,1fr)}
+    .masonry{columns:3 240px}
+    .cta__inner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+    .nav__cta{display:none}
+    .tours__grid{grid-template-columns:repeat(2,1fr)}
+    .testimonials__grid{grid-template-columns:1fr 1fr}
+    .hero__title{font-size:36px}
+}
+@media (max-width:640px){
+    .header__inner{height:60px}
+    .nav-toggle{display:inline-flex}
+    .nav{position:fixed;inset:60px 12px auto 12px;background:rgba(15,17,23,.96);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;display:none;flex-direction:column;gap:8px}
+    .nav.open{display:flex}
+    .nav__list{flex-direction:column}
+    .nav__cta{display:inline-flex}
+    .features__grid{grid-template-columns:1fr 1fr}
+    .tours__grid{grid-template-columns:1fr}
+    .testimonials__grid{grid-template-columns:1fr}
+    .masonry{columns:2 200px}
+    .section{padding:56px 0}
+}
+
+
